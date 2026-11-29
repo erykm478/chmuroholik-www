@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-11-29T07:15:51+00:00",
+ "aktualizacja": "2026-11-29T16:25:12+00:00",
  "kanal": {
   "id": "UC_JbBSEP0ljATQ0DWmCxADw",
   "url": "https://www.youtube.com/@chmuroholik",
@@ -7,11 +7,22 @@
  },
  "filmy": [
   {
+   "id": "wzXFzvGQzk4",
+   "tytul": "Włamałem się do własnego serwera.",
+   "typ": "short",
+   "data": "2026-11-29T09:00:15+00:00",
+   "wyswietlenia": 20,
+   "tytul_krotki": "Włamałem się do własnego serwera.",
+   "seria": null,
+   "zajawka": "Włamałem się do własnego serwera — 10 złych haseł i po kilku sekundach darmowy Wazuh podniósł alarm z godziną i adresem. 🐕‍🦺",
+   "opis": "Włamałem się do własnego serwera — 10 złych haseł i po kilku sekundach darmowy Wazuh podniósł alarm z godziną i adresem. 🐕‍🦺\n\n#wazuh #cyberbezpieczenstwo #homelab #techtok"
+  },
+  {
    "id": "Gz5TEe-wxkk",
    "tytul": "Włamałem się do własnego serwera. Złapał mnie darmowy program",
    "typ": "film",
    "data": "2026-11-28T09:00:01+00:00",
-   "wyswietlenia": 77,
+   "wyswietlenia": 103,
    "tytul_krotki": "Włamałem się do własnego serwera. Złapał mnie darmowy program",
    "seria": null,
    "zajawka": "Ten czerwony alarm to ktoś, kto dziesięć razy próbował zgadnąć hasło do mojego serwera. Program złapał go po kilku sekundach. Tym włamywaczem byłem ja. 🐕‍🦺",
@@ -66,7 +77,7 @@
    "tytul": "5 agentów AI naraz = polski Sejm",
    "typ": "short",
    "data": "2026-11-24T12:00:14+00:00",
-   "wyswietlenia": 115,
+   "wyswietlenia": 116,
    "tytul_krotki": "5 agentów AI naraz = polski Sejm",
    "seria": null,
    "zajawka": "Agenci AI to już nie czat, tylko cyfrowe stado pracowników w terminalu.",
@@ -238,7 +249,7 @@
    "tytul": "Darmowy sejf na wszystkie Twoje hasła",
    "typ": "short",
    "data": "2026-11-13T09:00:34+00:00",
-   "wyswietlenia": 263,
+   "wyswietlenia": 264,
    "tytul_krotki": "Darmowy sejf na wszystkie Twoje hasła",
    "seria": null,
    "zajawka": "KeePass to darmowy menedżer haseł: pamięta wszystkie Twoje hasła, a Ty tylko jedno, do sejfu.",
