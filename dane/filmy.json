@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-08T15:56:58+00:00",
+ "aktualizacja": "2026-12-09T01:30:54+00:00",
  "kanal": {
   "id": "UC_JbBSEP0ljATQ0DWmCxADw",
   "url": "https://www.youtube.com/@chmuroholik",
@@ -44,7 +44,7 @@
    "tytul": "Postawiłem własnego ChatGPT w domu. Za darmo i bez internetu",
    "typ": "film",
    "data": "2026-11-30T09:00:26+00:00",
-   "wyswietlenia": 466,
+   "wyswietlenia": 467,
    "tytul_krotki": "Postawiłem własnego ChatGPT w domu. Za darmo i bez internetu",
    "seria": null,
    "zajawka": "Wyciągnąłem wtyczkę z routera, w domu nie ma internetu, a mój czat AI dalej odpowiada, bo cały „mózg” siedzi w pudełku na biurku. 🔌🧠",
@@ -158,7 +158,7 @@
    "tytul": "Rust w jądrze Linuxa, czyli tako zamiast karpia na Wigilię 🌮",
    "typ": "short",
    "data": "2026-11-23T12:00:35+00:00",
-   "wyswietlenia": 71,
+   "wyswietlenia": 74,
    "tytul_krotki": "Rust w jądrze Linuxa, czyli tako zamiast karpia na Wigilię 🌮",
    "seria": null,
    "zajawka": "Rust w jądrze Linuxa wywołał jedną z największych kłótni w historii open source. Język C ufa programiście bezgranicznie, jak samochód bez ABS-u i pasów: dobry kierowca jeździ świetnie, ale jeden błąd i jest wypadek.",
@@ -191,7 +191,7 @@
    "tytul": "Który Linux jest tym prawdziwym? 🐧",
    "typ": "short",
    "data": "2026-11-22T09:00:09+00:00",
-   "wyswietlenia": 276,
+   "wyswietlenia": 278,
    "tytul_krotki": "Który Linux jest tym prawdziwym? 🐧",
    "seria": null,
    "zajawka": "Ubuntu, Debian, Fedora, Arch, Mint, Manjaro, Zorin… Linuxów do domu są setki. Który jest prawdziwy? Wszystkie i żaden.",
