@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-30T21:17:29+00:00",
+ "aktualizacja": "2027-01-01T10:36:18+00:00",
  "kanal": {
   "id": "UC_JbBSEP0ljATQ0DWmCxADw",
   "url": "https://www.youtube.com/@chmuroholik",
@@ -159,7 +159,7 @@
    "tytul": "Rust w jądrze Linuxa, czyli tako zamiast karpia na Wigilię 🌮",
    "typ": "short",
    "data": "2026-11-23T12:00:35+00:00",
-   "wyswietlenia": 79,
+   "wyswietlenia": 80,
    "tytul_krotki": "Rust w jądrze Linuxa, czyli tako zamiast karpia na Wigilię 🌮",
    "seria": null,
    "zajawka": "Rust w jądrze Linuxa wywołał jedną z największych kłótni w historii open source. Język C ufa programiście bezgranicznie, jak samochód bez ABS-u i pasów: dobry kierowca jeździ świetnie, ale jeden błąd i jest wypadek.",
